@@ -28,7 +28,7 @@ Version 20250527B :  8 cenários, incluindo cenário de "progresso e conquista" 
 
 5 - Jornada do Heroi - Progress and Achievement  (Habitica)
 
-6 - Companheiro de Auto Cuidado - Progress and Achievement (Fynch)
+6 - Companheiro de Auto Cuidado - Progress and Achievement (Finch)
 
 7 - Jornada do Avatar - Progress and Achievement
 
