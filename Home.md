@@ -2,7 +2,7 @@ Version 20250527 : 6 SCENARIOS, updated Wiki
 
 https://claude.ai/public/artifacts/c2c0b2d1-0fc2-4b3f-b7aa-563861511e18
 
-Next steps, compare with bechmarks (Competitive Social challenges, Avatar progress)
+Next steps, compare with benchmarks (Competitive Social challenges, Avatar progress)
 
 Glossario (PTBR)
 
@@ -15,3 +15,8 @@ Princípios usados para gerar o Loop de D0 para gerar engajamento em D1.
 5) Mecânica de Perda: Mostrar o que o usuário perderá se não retornar no Dia 1
 6) Micro-Compromissos: Solicitar confirmação explícita de retorno no final do Dia 0
 7) Feedback de Progresso: Mostrar visualização clara do progresso já alcançado
+
+Version 20250527B :  8 cenários, incluindo cenário de "progresso e conquista" inspirado no Habitica (Jornada do herói) e de autocuidado com VPet inspirado no Finch, atualizei as planilhas de "espaço de solução"
+
+https://claude.ai/public/artifacts/0a3923c5-f7d2-46ae-9338-a31d583942ab
+
