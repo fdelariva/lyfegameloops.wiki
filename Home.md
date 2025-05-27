@@ -19,11 +19,17 @@ Princípios usados para gerar o Loop de D0 para gerar engajamento em D1.
 Version 20250527B :  8 cenários, incluindo cenário de "progresso e conquista" inspirado no Habitica (Jornada do herói) e de autocuidado com Virtual Pet inspirado no Finch, atualizei as planilhas de "espaço de solução". 
 
 1 - Cartas do Destino
+
 2 - Jornada do Oraculo (usado pelo Finch e pelo Duolingo)
+
 3 - Streak Acelerado (Duolingo)
-4 - Desafio Competitivo (Gymprats
+
+4 - Desafio Competitivo (Gymprats)
+
 5 - Jornada do Heroi - Progress and Achievement  (Habitica)
+
 6 - Companheiro de Auto Cuidado - Progress and Achievement (Fynch)
+
 7 - Jornada do Avatar - Progress and Achievement
 
 
