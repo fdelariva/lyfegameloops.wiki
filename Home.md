@@ -3,3 +3,15 @@ Version 20250527 : 6 SCENARIOS, updated Wiki
 https://claude.ai/public/artifacts/c2c0b2d1-0fc2-4b3f-b7aa-563861511e18
 
 Next steps, compare with bechmarks (Competitive Social challenges, Avatar progress)
+
+Glossario (PTBR)
+
+Princípios usados para gerar o Loop de D0 para gerar engajamento em D1.
+
+1) Efeito Zeigarnik: Deixar algo claramente inacabado no Dia 0 que só pode ser concluído no Dia 1
+2) Recompensa Escalada: Fazer as recompensas do Dia 1 significativamente melhores que as do Dia 0
+3) Notificações Personalizadas: Utilizar dados reais da atividade do Dia 0 nas notificações do Dia 1
+4) Exclusividade Temporal: Oferecer algo disponível APENAS no Dia 1 (e que nunca mais estará)
+5) Mecânica de Perda: Mostrar o que o usuário perderá se não retornar no Dia 1
+6) Micro-Compromissos: Solicitar confirmação explícita de retorno no final do Dia 0
+7) Feedback de Progresso: Mostrar visualização clara do progresso já alcançado
