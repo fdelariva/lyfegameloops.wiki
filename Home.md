@@ -32,6 +32,7 @@ Version 20250527B :  8 cenários, incluindo cenário de "progresso e conquista" 
 
 7 - Jornada do Avatar - Progress and Achievement
 
+https://lyfegameloops.lovable.app/
 
-https://claude.ai/public/artifacts/0a3923c5-f7d2-46ae-9338-a31d583942ab
+https://claude.ai/public/artifacts/0d4b00fe-84db-44f8-ba44-d70a79746ea7
 
