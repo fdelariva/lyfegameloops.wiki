@@ -32,7 +32,10 @@ Version 20250527B :  8 cenários, incluindo cenário de "progresso e conquista" 
 
 7 - Jornada do Avatar - Progress and Achievement
 
-https://lyfegameloops.lovable.app/
-
 https://claude.ai/public/artifacts/0d4b00fe-84db-44f8-ba44-d70a79746ea7
+
+Release Notes da Versão 3 - 20250629
+a) Criação de um editor de escolha de hábitos, baseado no Finch que permite escolher de uma lista de 7 e criar hábitos customizados.
+b) Criação conceito de Baú surpresa diário que você coleta quando termina o desafio do dia e contem uma carga supresa de cartas com atributos ou elementos do jogo.
+https://lyfegameloops.lovable.app/
 
