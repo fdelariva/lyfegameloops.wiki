@@ -34,11 +34,22 @@ Version 20250527B :  8 cenários, incluindo cenário de "progresso e conquista" 
 
 https://claude.ai/public/artifacts/0d4b00fe-84db-44f8-ba44-d70a79746ea7
 
-Release Notes da Versão 3 - 20250629
+Release Notes da Versão 3 - 20250529
 
 a) Criação de um editor de escolha de hábitos, baseado no Finch que permite escolher de uma lista de 7 e criar hábitos customizados.
 
 b) Criação conceito de Baú surpresa diário que você coleta quando termina o desafio do dia e contem uma carga supresa de cartas com atributos ou elementos do jogo.
 
 https://lyfegameloops.lovable.app/
+
+Release Notes V4 - 20250603
+
+a) Criação de Swipe left para deleção de hábitos
+b) Criação de Swipe Right para repetir e escolher os dias da semana de repetir hábitos
+c) Criação de conteúdo de "Por que" fazer e "Colo Fazer"
+c.2) ícone do cérebro
+d) Repetição das funcionalidades acima no dashboard
+e) Alteração do Treasure chest para ter um quiz com prémios surpresa para o dia seguinte
+
+Notas para release futuros, Sugestão do oráculo para hábitos
 
