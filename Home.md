@@ -53,5 +53,12 @@ e) Alteração do "Treasure chest" para ter um quiz com prémios surpresa para o
 f) Criação da Funcionalidade "Pergunte ao oráculo" para sugestão de hábitos
 f.1) Criação da experiência de aceitar, recusar ou interromper as sugestões
 
+Release Notes V4 - 20250603-3
+Correção de Bugs : Swipe para mobile
+G) Extensão da funcionalidade de "Pergunte ao Oraculo" e "hábitos customizados"  para a tela de dashboard
+H) Extensão dos Swipes L e R para tela de dashboard
+I) Tinder like experience para o modal do "Pergunte ao Oraculo"
+
+
 
 
