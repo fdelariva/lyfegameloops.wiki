@@ -49,7 +49,9 @@ b) Criação de Swipe Right para repetir e escolher os dias da semana de repetir
 c) Criação de conteúdo de "Por que" fazer e "Colo Fazer"
 c.2) ícone do cérebro
 d) Repetição das funcionalidades acima no dashboard
-e) Alteração do Treasure chest para ter um quiz com prémios surpresa para o dia seguinte
+e) Alteração do "Treasure chest" para ter um quiz com prémios surpresa para o dia seguinte
+f) Criação da Funcionalidade "Pergunte ao oráculo" para sugestão de hábitos
+f.1) Criação da experiência de aceitar, recusar ou interromper as sugestões
 
-Notas para release futuros, Sugestão do oráculo para hábitos
+
 
